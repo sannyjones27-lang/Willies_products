@@ -68,3 +68,43 @@ body {
 }
 
 
+.navbar {
+  display: flex;
+  align-items: center;   /* vertically align */
+  justify-content: flex-start; /* keep everything on the left */
+  gap: 20px; /* space between logo and links */
+  padding: 10px 20px;
+}
+
+.logo {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+
+  .navbar-container {
+  display: flex;
+  align-items: center;       /* keeps items in same line */
+  justify-content: flex-start; /* everything stays left */
+  padding: 10px 20px;
+}
+
+.logo {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.links {
+  margin-left: 40px; /* space between logo and links */
+}
+
+.App-header {
+  display: flex;
+  flex-direction: row;   /* ✅ forces same line */
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 20px;
+}
